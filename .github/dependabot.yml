@@ -4,7 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    # target-branch があると、この設定がセキュリティ更新に効かない
+    # target-branch を書くと、セキュリティ更新の PR に groups が使われなくなる
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
