@@ -11,11 +11,11 @@ updates:
       interval: "daily"
     # target-branch を書くと、この設定がセキュリティ更新に効かなくなる。develop はデフォルトブランチなので省く
     groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
       # セキュリティ更新は minor/patch だけを 1 本にまとめる。major は個別 PR のまま
       security:
         applies-to: security-updates
-        update-types: ["minor", "patch"]
-      minor-and-patch:
         update-types: ["minor", "patch"]
       eslint:
         patterns:
