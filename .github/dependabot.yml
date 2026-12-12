@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    # 公開直後の版は乗っ取りに気づかれる前のことがあるので、自動マージの前に寝かせる
+    cooldown:
+      default-days: 3
     # target-branch を書くと、セキュリティ更新の PR に groups が使われなくなる
     groups:
       minor-and-patch:
