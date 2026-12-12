@@ -12,3 +12,5 @@ permissions:
 jobs:
   dependabot:
     uses: hal-shu-sato/actions/.github/workflows/dependabot.yml@main
+    with:
+      auto-merge: minor
