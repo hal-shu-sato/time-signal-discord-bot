@@ -22,7 +22,9 @@
     "prettier": "^3.10.2"
   },
   "scripts": {
-    "start": "node index.js"
+    "lint": "eslint .",
+    "start": "node index.js",
+    "test": "node --test"
   },
   "packageManager": "pnpm@11.22.0"
 }

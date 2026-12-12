@@ -16,10 +16,10 @@ const isAddedInList = (voiceId) => {
   });
 };
 
-broadcast.on("subscribe", (dispatcher) => {
+broadcast.on("subscribe", () => {
   logger.info("New broadcast subscriber!");
 });
-broadcast.on("unsubscribe", (dispatcher) => {
+broadcast.on("unsubscribe", () => {
   logger.info("Channel unsubscribed from broadcast :(");
 });
 
@@ -179,4 +179,7 @@ cron.schedule(
   options,
 );
 
-client.login();
+// テストから Discord につながずに組み立てだけを確かめるため、直接起動したときだけログインする
+if (require.main === module) client.login();
+
+module.exports = client;
